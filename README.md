@@ -18,8 +18,8 @@
  
 OSX / Linux / DOS  Parse XML resource files
 
-  [![Build status](https://travis-ci.org/landenlabs/llxml.svg?branch=master)](https://travis-ci.org/landenlabs/llxml)
-  [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE.txt)
+  [![Build status](https://github.com/landenlabs/llxml/actions/workflows/build.yml/badge.svg)](https://github.com/landenlabs/llxml/actions/workflows/build.yml)
+  [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](llcommon/LICENSE)
   ![Language](https://img.shields.io/badge/language-C%2B%2B17-blue.svg)
   ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey.svg)
 
@@ -64,7 +64,7 @@ Visit home website
 
 Help Banner:
 <pre>
-llxml  Dennis Lang v1.2 (landenlabs.com) Nov 26 2024
+llxml  Dennis Lang v6.07.10 (landenlabs.com) Aug 13 2026
 
 Des: Xml parse and ??
 Use: llxml [options] directories...   or  files
@@ -93,7 +93,7 @@ Use: llxml [options] directories...   or  files
     </resources>
 
    Output:
-    Files written per -outFmt pattern for each BEGIN/END NAMESPACE region found
+
 </pre>
 
 ### License
@@ -112,4 +112,4 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 ```
-See [LICENSE.txt](LICENSE.txt) for the full license text.
+See [llcommon/LICENSE](llcommon/LICENSE) for the full license text.
